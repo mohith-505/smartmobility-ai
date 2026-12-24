@@ -1,0 +1,6 @@
+# SmartMobility AI — Python 3 Dependencies
+# Core web app & SQLite DB run with Python 3 standard library (zero extra installs).
+# The packages below are used by ml/train_cancellation_model.py for model training & evaluation:
+scikit-learn>=1.5.0
+pandas>=2.2.0
+numpy>=2.0.0

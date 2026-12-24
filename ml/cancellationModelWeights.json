@@ -1,0 +1,138 @@
+{
+  "modelName": "LogisticRegression (StandardScaler + Balanced)",
+  "datasetSize": 5000,
+  "cancellationRate": 0.2756,
+  "trainSize": 4000,
+  "testSize": 1000,
+  "numericFeatures": [
+    "hour",
+    "distance_km",
+    "charging_speed_kw",
+    "price_per_kwh",
+    "duration_min",
+    "lead_time_min",
+    "rating",
+    "weekend"
+  ],
+  "categoricalFeatures": [
+    "charger_type",
+    "station_type"
+  ],
+  "encodedFeatureNames": [
+    "hour",
+    "distance_km",
+    "charging_speed_kw",
+    "price_per_kwh",
+    "duration_min",
+    "lead_time_min",
+    "rating",
+    "weekend",
+    "charger_type_AC Fast",
+    "charger_type_DC Fast",
+    "station_type_Community",
+    "station_type_Home"
+  ],
+  "numericMedians": [
+    16.0,
+    3.12,
+    22.0,
+    11.535,
+    48.0,
+    82.0,
+    4.27,
+    0.0
+  ],
+  "scalerMeans": [
+    15.01825,
+    3.60674,
+    23.69365,
+    11.988943,
+    47.8475,
+    109.21125,
+    4.277283,
+    0.2885
+  ],
+  "scalerScales": [
+    4.782877,
+    2.346601,
+    16.092683,
+    2.535258,
+    19.557805,
+    95.638636,
+    0.364649,
+    0.453065
+  ],
+  "coefficients": [
+    0.150214,
+    0.465918,
+    -0.051728,
+    0.255349,
+    -0.067474,
+    0.786957,
+    -0.303821,
+    0.038324,
+    -0.125814,
+    -0.078541,
+    0.125606,
+    0.727077
+  ],
+  "intercept": -0.278695,
+  "metrics": {
+    "Logistic Regression": {
+      "accuracy": 0.717,
+      "precision": 0.491,
+      "recall": 0.656,
+      "f1": 0.561,
+      "roc_auc": 0.759,
+      "cv_5fold_f1_mean": 0.544,
+      "confusion_matrix": {
+        "tn": 536,
+        "fp": 188,
+        "fn": 95,
+        "tp": 181
+      }
+    },
+    "Decision Tree": {
+      "accuracy": 0.673,
+      "precision": 0.437,
+      "recall": 0.638,
+      "f1": 0.518,
+      "roc_auc": 0.704,
+      "cv_5fold_f1_mean": 0.486,
+      "confusion_matrix": {
+        "tn": 497,
+        "fp": 227,
+        "fn": 100,
+        "tp": 176
+      }
+    },
+    "Random Forest": {
+      "accuracy": 0.749,
+      "precision": 0.545,
+      "recall": 0.543,
+      "f1": 0.544,
+      "roc_auc": 0.747,
+      "cv_5fold_f1_mean": 0.509,
+      "confusion_matrix": {
+        "tn": 599,
+        "fp": 125,
+        "fn": 126,
+        "tp": 150
+      }
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.755,
+      "precision": 0.615,
+      "recall": 0.301,
+      "f1": 0.404,
+      "roc_auc": 0.74,
+      "cv_5fold_f1_mean": 0.422,
+      "confusion_matrix": {
+        "tn": 672,
+        "fp": 52,
+        "fn": 193,
+        "tp": 83
+      }
+    }
+  }
+}
