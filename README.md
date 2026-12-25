@@ -109,4 +109,3 @@ python ml/train_cancellation_model.py
 ## Honest Scope, Limitations & Credits
 - **Simulated Prototype Data:** Stations, travel item providers, payments, and the 5,000-record ML dataset are simulated for academic demonstration.
 - **Future Roadmap:** Live OCPP station telemetry, PostgreSQL + FastAPI backend, Razorpay/Stripe payments, and push notifications.
-- **Project Team (KG Reddy College of Engineering & Technology — Batch 4):** V. Manisha (`24QM1A66C4`), Neerav Reddy (`24QM1A66B2`), Saikam Mohith (`24QM1A66A8`).
